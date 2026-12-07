@@ -87,9 +87,15 @@
 
 # Q=15
 
+<<<<<<< HEAD
 # a = set(map(int, input().split()))
 # b = set(map(int, input().split()))
 # c = set(map(int, input().split()))
+=======
+# a={1,2,3,4}
+# b={2,3,5}
+# c={3,4,6}
+>>>>>>> e0f78cf913ebbe56858bcc74df29150bb5a54acc
 # result = (a & b) | (b & c) | (a & c)
 # result -= (a & b & c)
 # print(result)
