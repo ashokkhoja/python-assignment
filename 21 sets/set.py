@@ -87,9 +87,9 @@
 
 # Q=15
 
-a = set(map(int, input().split()))
-b = set(map(int, input().split()))
-c = set(map(int, input().split()))
-result = (a & b) | (b & c) | (a & c)
-result -= (a & b & c)
-print(result)
+# a = set(map(int, input().split()))
+# b = set(map(int, input().split()))
+# c = set(map(int, input().split()))
+# result = (a & b) | (b & c) | (a & c)
+# result -= (a & b & c)
+# print(result)
