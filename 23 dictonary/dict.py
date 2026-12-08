@@ -42,6 +42,75 @@
 
 # Q=7
 
-a={'name': 'Arun', 'age': 20}
+# data = {'name': 'Arun', 'age': 20}
+# print(data.get("city", "Unknown"))
 
-print(a)
+
+# Q=8
+# sum=0
+# a={'book': 120, 'pen': 15, 'bag': 500}
+# for value in a.values():
+#     sum+=value
+# print(sum)
+
+
+# Q=9
+
+# a={'a': 1, 'b': 2}
+# b={'b': 5, 'c': 3}
+# a.update(b)
+# print(a)
+
+
+# Q=10
+
+# a = ["apple","pear","apple","mango","pear","apple"]
+# b = a.count("apple")
+# c = a.count("pear")
+# d = a.count("mango")
+# e = {"apple":f"{b}", "pear":f"{c}", "mango":f"{d}"}
+# print(e)
+
+# Q=11
+
+# max=0
+# name=""
+# a={'Asha': 82, 'Ravi': 95, 'Mina': 88}
+# for ch,chr in a.items():
+#     if max<chr:
+#         max=chr
+#         name=ch
+# print(name,max)
+    
+# Q=12
+
+# a={'Asha': {'Math': 90, 'Science': 85}, 'Ravi': {'Math': 78, 'Science': 92}}
+# print(a["Ravi"]["Science"])
+
+# Q=13
+
+# data = {'Asha': 101, 'Ravi': 102, 'Mina': 103}
+# new_data = {}
+# for name, id in data.items():
+#     new_data[id] = name
+# print(new_data)
+
+# Q=14
+
+# a={'tea': 40, 'coffee': 80, 'juice': 60, 'water': 20}
+# minium=int(input())
+# for product in sorted(a):
+#     if a[product]>=minium:
+#         print(product)
+
+
+# Q=15
+
+# a = {'Sales': ['Asha', 'Ravi'], 'Tech': ['Mina', 'Ravi']}
+# result = []
+# for department, employees in a.items():
+#     for employee in employees:
+#         result.append((employee, department))
+# result.sort()
+# for employee, department in result:
+#     print(employee + ": " + department)
