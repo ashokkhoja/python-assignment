@@ -105,12 +105,17 @@
 
 
 # Q=15
+# students={'Sales': ['Asha', 'Ravi'], 'Tech': ['Mina', 'Ravi']}
+# output={}
+# for key,value in students.items():
+#     for name in value:
+#         if name not in output:
+#             output[name]=[]
+#         output[name].append(key)
+# for key,value in sorted(output.items()):
+#     print(key,end=" ")
+#     print(",".join(value))
 
-# a = {'Sales': ['Asha', 'Ravi'], 'Tech': ['Mina', 'Ravi']}
-# result = []
-# for department, employees in a.items():
-#     for employee in employees:
-#         result.append((employee, department))
-# result.sort()
-# for employee, department in result:
-#     print(employee + ": " + department)
+
+
+
